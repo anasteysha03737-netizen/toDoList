@@ -1,0 +1,101 @@
+@import './reset.css';
+
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+
+.none {
+    display: none;
+}
+
+body { 
+    font-family: "Nunito", sans-serif;
+
+    background-image: url('./../img/bg.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+}
+
+.glass-container {
+    margin: 30px;
+    padding: 40px;
+    border-radius: 20px;
+    backdrop-filter: blur(5px);
+    background: rgba(255, 255, 255, 0.1);
+    box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4);
+}
+
+.title {
+    margin: 20px 0;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.form {
+    margin-bottom: 20px;
+
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.input {
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 5px 20px;
+    border-radius: 20px;
+}
+
+.btn-1 {
+    padding: 5px 20px;
+    border-radius: 20px;
+    background-color: rgb(252, 198, 49);
+}
+
+.list {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.item {
+    position: relative;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    border-radius: 20px;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    padding: 10px 10px 10px 35px;
+}
+
+.item::before {
+    content: '';
+
+    position: absolute;
+    left: 10px;
+    width: 20px;
+    height: 20px;
+    background: url('./../img/paw.svg');
+}
+
+.task-title--done {
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.icon {
+    pointer-events: none;
+    width: 15px;
+    height: 15px;
+    margin: 5px;
+}
+
+
+
+
